@@ -139,6 +139,7 @@ sh tests/test_optimize.sh
 ## 开源协议与致谢
 
 - 本仓库脚本与配置文件采用 [MIT License](LICENSE) 开源，仓库本身不分发任何第三方二进制文件。
+- **协作与贡献**：本项目由 [SunriseJett](https://github.com/SunriseJett) 主导真机实测与方案落地，并与 **Google Gemini** 协作完成内存瓶颈分析、全自动优化脚本、防泄漏配置及测试套件编写。
 - 运行时脚本将从以下上游官方项目实时获取组件，感谢上游作者与社区贡献：
   - [vernesong/OpenClash](https://github.com/vernesong/OpenClash)（MIT License）
   - [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)（GPL-3.0 License）
